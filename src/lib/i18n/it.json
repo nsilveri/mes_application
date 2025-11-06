@@ -1,0 +1,49 @@
+{
+  "home": {
+    "title": "Pagina Home",
+    "description": "Questa è una pagina d'esempio del template",
+    "welcome_title": "Benvenuto nel Template",
+    "welcome_description": "Questa è la pagina Home del template. Puoi personalizzare questo contenuto secondo le tue esigenze. Il layout include una griglia responsive e card di esempio che puoi modificare o sostituire con i tuoi contenuti.",
+    "example_card_1": "Card di Esempio 1",
+    "example_card_2": "Card di Esempio 2",
+    "example_card_3": "Card di Esempio 3",
+    "card_description_1": "Questa è una card di esempio",
+    "card_description_2": "Questa è un'altra card di esempio",
+    "card_description_3": "Template personalizzabile",
+    "example_action": "Azione esempio",
+    "loading": "Caricamento..."
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "description": "Questa è una pagina d'esempio per le impostazioni.",
+    "language": "Lingua",
+    "english": "Inglese",
+    "italian": "Italiano",
+    "save": "Salva impostazioni",
+    "settings_saved": "Impostazioni salvate!",
+    "theme": "Tema",
+    "light": "Chiaro",
+    "dark": "Scuro",
+    "notifications": "Notifiche",
+    "enable_notifications": "Abilita notifiche"
+  },
+  "about": {
+    "title": "Informazioni",
+    "description": "Questa è una pagina d'esempio del template",
+    "template_info": "Informazioni Template",
+    "version": "Versione",
+    "description_long": "Questo template fornisce una solida base per costruire applicazioni desktop con Svelte e Tauri. Include il supporto per l'internazionalizzazione, una UI pulita con Tailwind CSS, ed è pronto per essere personalizzato secondo le tue necessità specifiche.",
+    "features": "Caratteristiche",
+    "feature_1": "Svelte 5 con SvelteKit",
+    "feature_2": "Tauri 2.0 per app desktop",
+    "feature_3": "Tailwind CSS per lo styling",
+    "feature_4": "Internazionalizzazione (i18n)",
+    "feature_5": "Design responsive",
+    "feature_6": "Struttura pulita e minimale"
+  },
+  "footer": {
+    "home": "Home",
+    "settings": "Impostazioni",
+    "about": "Informazioni"
+  }
+}

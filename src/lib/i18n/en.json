@@ -1,0 +1,49 @@
+{
+  "home": {
+    "title": "Home Page",
+    "description": "This is an example page of the template",
+    "welcome_title": "Welcome to the Template",
+    "welcome_description": "This is the Home page of the template. You can customize this content according to your needs. The layout includes a responsive grid and example cards that you can modify or replace with your content.",
+    "example_card_1": "Example Card 1",
+    "example_card_2": "Example Card 2", 
+    "example_card_3": "Example Card 3",
+    "card_description_1": "This is an example card",
+    "card_description_2": "This is another example card",
+    "card_description_3": "Customizable template",
+    "example_action": "Example Action",
+    "loading": "Loading..."
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "This is an example page for settings.",
+    "language": "Language",
+    "english": "English",
+    "italian": "Italian",
+    "save": "Save settings",
+    "settings_saved": "Settings saved!",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "notifications": "Notifications",
+    "enable_notifications": "Enable notifications"
+  },
+  "about": {
+    "title": "About",
+    "description": "This is an example page of the template",
+    "template_info": "Template Information",
+    "version": "Version",
+    "description_long": "This template provides a solid foundation for building desktop applications with Svelte and Tauri. It includes internationalization support, a clean UI with Tailwind CSS, and is ready to be customized for your specific needs.",
+    "features": "Features",
+    "feature_1": "Svelte 5 with SvelteKit",
+    "feature_2": "Tauri 2.0 for desktop apps",
+    "feature_3": "Tailwind CSS for styling",
+    "feature_4": "Internationalization (i18n)",
+    "feature_5": "Responsive design",
+    "feature_6": "Clean and minimal structure"
+  },
+  "footer": {
+    "home": "Home",
+    "settings": "Settings",
+    "about": "About"
+  }
+}
